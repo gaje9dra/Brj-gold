@@ -92,10 +92,32 @@ export default function HomePage() {
         <div className="hero__image" />
         <div className="hero__veil" />
         <div className="hero__content">
-          <p className="eyebrow hero__eyebrow"><span /> THE ART OF BEING YOU</p>
-          <h1 id="hero-title">A little gold.<br /><em>A lot of meaning.</em></h1>
-          <p className="hero__copy">Jewellery to hold close, wear often, and pass on. Discover pieces made for the moments that become your story.</p>
-          <a className="button button--light" href="#collections">EXPLORE THE COLLECTION <ArrowUpRight size={15} /></a>
+          <p className="eyebrow hero__eyebrow"><span /> JEWELLERY FOR YOUR EVERY MOMENT</p>
+          <h1 id="hero-title">Gold that feels<br /><em>like you.</em></h1>
+          <p className="hero__copy">Discover thoughtfully crafted pieces that make every day feel a little more extraordinary. Made to be worn, loved and remembered.</p>
+          <div className="hero__actions">
+            <a className="button button--light" href="#collections">EXPLORE COLLECTIONS <ArrowUpRight size={15} /></a>
+            <a className="hero__secondary" href="#story">OUR STORY <ArrowUpRight size={14} /></a>
+          </div>
+        </div>
+        <div className="hero-showcase" aria-label="Featured BRJ Gold jewellery">
+          <div className="hero-showcase__main">
+            <div className="hero-showcase__main-image" />
+            <span className="hero-showcase__label">THE EVERYDAY EDIT</span>
+            <span className="hero-showcase__caption">Pieces to keep close</span>
+          </div>
+          <div className="hero-showcase__floating hero-showcase__floating--top">
+            <div className="hero-showcase__small-image hero-showcase__small-image--ring" />
+            <span>THE HEIRLOOM RING</span>
+          </div>
+          <div className="hero-showcase__floating hero-showcase__floating--left">
+            <div className="hero-showcase__small-image hero-showcase__small-image--pendant" />
+            <span>GOLD, REIMAGINED</span>
+          </div>
+          <div className="hero-showcase__note">
+            <span className="hero-showcase__note-icon">✦</span>
+            <div><strong>Made to mean more</strong><small>Thoughtful details, timeless pieces</small></div>
+          </div>
         </div>
         <div className="hero__index"><span>01</span><i /> 03</div>
         <a className="hero__scroll" href="#collections"><span>SCROLL TO DISCOVER</span><ArrowDown size={14} /></a>
