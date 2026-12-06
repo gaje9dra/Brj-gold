@@ -1,15 +1,39 @@
 # BRJ Gold
 
-Premium jewellery storefront built with Next.js, React, TypeScript and Tailwind CSS.
+A premium jewellery storefront built with Next.js, React, TypeScript and Tailwind CSS.
 
-## Project status
+## Current phase
 
-Phase 0 — foundation and design system.
+**Phase 0 — Foundation and first visual implementation**
+
+The initial scaffold includes:
+- Next.js App Router with strict TypeScript
+- Tailwind CSS v4 through PostCSS
+- ESLint flat configuration
+- Responsive jewellery storefront landing page
+- Editorial hero, collections, featured products, brand story and newsletter sections
+- CSS motion, hover interactions and reduced-motion support
+- Basic metadata and Open Graph defaults
 
 ## Reference direction
 
-Utsavy is the interaction and visual reference. BRJ Gold will use an independently authored jewellery storefront, with its own brand assets, copy and product content. Exact font families, color tokens, spacing and motion timings must be verified against the live reference before being treated as locked design tokens.
+Utsavy is the interaction and visual reference. BRJ Gold uses independently authored jewellery content and a distinct brand identity. The exact reference font families, colors, spacing and animation timings remain subject to browser-level verification against the live Utsavy site; the current palette and typography are provisional implementation tokens, not claimed exact matches.
 
-## Development
+## Requirements
 
-The application setup and commands will be documented here as the project foundation is added.
+- Node.js >= 24.21.0
+- npm >= 11.6.0
+
+## Commands
+
+```bash
+npm install
+npm run dev
+npm run lint
+npm run typecheck
+npm run build
+```
+
+## Notes
+
+Product names, prices, product imagery and promotional content in the first pass are demonstration content. Replace them with approved BRJ Gold catalog data before launch. Checkout, authentication, inventory, payment processing, order management and admin functionality are not implemented in this foundation phase.
